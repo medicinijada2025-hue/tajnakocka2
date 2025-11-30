@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tajna Kocka</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div id="app-container">
+        <p id="initial-text">Klikni i otvori sam ako misliš da je Lijepo u životu</p>
+        
+        <div class="cube-container" id="cube-container"> 
+            <div class="cube" id="cube">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face right"></div>
+                <div class="face left"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+        </div>
+
+        <div id="revealed-message" class="hidden">
+            <p>I TO ĆE PROĆI</p>
+            <button id="close-button">Zatvori</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
